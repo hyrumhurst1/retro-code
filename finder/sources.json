@@ -1,0 +1,291 @@
+{
+  "ollama": {
+    "name": "Ollama",
+    "check": "models",
+    "signup": "https://ollama.com/download",
+    "env": null,
+    "privacy": "Stays on your PC.",
+    "limits": "Limited by your PC’s speed and memory.",
+    "url": "https://ollama.com/download",
+    "verified": "2026-12-19",
+    "status": "live",
+    "account": "None",
+    "steps": [
+      "Install Ollama and download a model.",
+      "Start Ollama on port 11434 and select an installed model."
+    ]
+  },
+  "lmstudio": {
+    "name": "LM Studio",
+    "check": "models",
+    "signup": "https://lmstudio.ai/download",
+    "env": null,
+    "privacy": "Stays on your PC.",
+    "limits": "Limited by your PC’s speed and memory.",
+    "url": "https://lmstudio.ai/download",
+    "verified": "2026-12-19",
+    "status": "listed",
+    "account": "None",
+    "steps": [
+      "Install LM Studio and load a model.",
+      "Start its local server on port 1234 and select that model."
+    ]
+  },
+  "llamacpp": {
+    "name": "llama.cpp",
+    "check": "models",
+    "signup": "https://github.com/ggml-org/llama.cpp",
+    "env": null,
+    "privacy": "Stays on your PC.",
+    "limits": "Limited by your PC’s speed and memory.",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "verified": "2026-12-19",
+    "status": "listed",
+    "account": "None",
+    "steps": [
+      "Install llama.cpp and download a GGUF model.",
+      "Run llama-server with that model on port 8080 and select it."
+    ]
+  },
+  "openrouter": {
+    "name": "OpenRouter",
+    "check": "models",
+    "signup": "https://openrouter.ai/settings/keys",
+    "env": "OPENROUTER_API_KEY",
+    "privacy": "Free use may be logged by the model maker.",
+    "limits": "20 requests per minute. 50 per day below $10 purchased, 1,000 per day from $10 purchased.",
+    "url": "https://openrouter.ai/docs/api/reference/limits",
+    "verified": "2026-12-19",
+    "status": "live",
+    "account": "Account and key",
+    "steps": [
+      "Create a free OpenRouter account and key.",
+      "Set OPENROUTER_API_KEY and select a free model with tool support."
+    ]
+  },
+  "stealth": {
+    "name": "OpenRouter stealth models",
+    "check": "page",
+    "signup": "https://openrouter.ai/settings/keys",
+    "env": "OPENROUTER_API_KEY",
+    "privacy": "Logged for feedback and training.",
+    "limits": "20 requests per minute. 50 per day below $10 purchased, 1,000 per day from $10 purchased.",
+    "url": "https://openrouter.ai/announcements",
+    "verified": "2026-12-19",
+    "status": "listed",
+    "account": "Account and key",
+    "steps": [
+      "Create a free OpenRouter account and key.",
+      "Set OPENROUTER_API_KEY and select a free model with tool support.",
+      "Check the announcement for a current stealth offer."
+    ]
+  },
+  "nemotron": {
+    "name": "Nemotron on OpenRouter",
+    "check": "page",
+    "signup": "https://openrouter.ai/settings/keys",
+    "env": "OPENROUTER_API_KEY",
+    "privacy": "Free use may be logged by the model maker.",
+    "limits": "20 requests per minute. 50 per day below $10 purchased, 1,000 per day from $10 purchased.",
+    "url": "https://openrouter.ai/docs/api/reference/limits",
+    "verified": "2026-12-19",
+    "status": "live",
+    "account": "Account and key",
+    "steps": [
+      "Create a free OpenRouter account and key.",
+      "Set OPENROUTER_API_KEY and choose an available free Nemotron model."
+    ]
+  },
+  "nvidia": {
+    "name": "NVIDIA",
+    "check": "models",
+    "signup": "https://build.nvidia.com/",
+    "env": "NVIDIA_API_KEY",
+    "privacy": "Privacy terms have not been checked.",
+    "limits": "Trial limits vary by model and appear on the site.",
+    "url": "https://forums.developer.nvidia.com/t/is-nim-free/369368",
+    "verified": "2026-12-19",
+    "status": "live",
+    "account": "Account and key",
+    "steps": [
+      "Sign in to NVIDIA and generate an API key.",
+      "Set NVIDIA_API_KEY and choose a trial model."
+    ]
+  },
+  "sambanova": {
+    "name": "SambaNova Cloud",
+    "check": "page",
+    "signup": "https://cloud.sambanova.ai/",
+    "env": "SAMBANOVA_API_KEY",
+    "privacy": "Privacy terms have not been checked.",
+    "limits": "$5 starter credit without a card. Rate limit reports conflict.",
+    "url": "https://cloud.sambanova.ai/plans",
+    "verified": "2026-12-19",
+    "status": "unclear",
+    "account": "Account and key",
+    "steps": [
+      "Create an account and check your starter credit.",
+      "Generate a key, set SAMBANOVA_API_KEY and choose a model."
+    ]
+  },
+  "cloudflare": {
+    "name": "Cloudflare Workers AI",
+    "check": "page",
+    "signup": "https://dash.cloudflare.com/",
+    "env": "CLOUDFLARE_API_TOKEN",
+    "privacy": "Privacy terms have not been checked.",
+    "limits": "10,000 Neurons per day shared across models. Resets at 00:00 UTC.",
+    "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+    "verified": "2026-12-19",
+    "status": "listed",
+    "account": "Account, token and account ID",
+    "steps": [
+      "Create a Cloudflare account and a Workers AI API token.",
+      "Set CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID, then select a model."
+    ]
+  },
+  "huggingface": {
+    "name": "Hugging Face",
+    "check": "models",
+    "signup": "https://huggingface.co/settings/tokens",
+    "env": "HF_TOKEN",
+    "privacy": "Varies by provider.",
+    "limits": "$0.10 monthly credit for free accounts. PRO gets $2.",
+    "url": "https://huggingface.co/docs/inference-providers/pricing",
+    "verified": "2026-12-19",
+    "status": "listed",
+    "account": "Account and key",
+    "steps": [
+      "Create a token with Inference Providers access.",
+      "Set HF_TOKEN and choose a model within your credit."
+    ]
+  },
+  "together": {
+    "name": "Together AI",
+    "check": "page",
+    "signup": "https://api.together.ai/",
+    "env": "TOGETHER_API_KEY",
+    "privacy": "Privacy terms have not been checked.",
+    "limits": "Trial credit unclear. Official pages conflict.",
+    "url": "https://docs.together.ai/docs/get-started",
+    "verified": "2026-12-19",
+    "status": "unclear",
+    "account": "Account and key",
+    "steps": [
+      "Check your account for trial credit before using the API.",
+      "Finder only. No engine preset is available."
+    ]
+  },
+  "groq": {
+    "name": "Groq",
+    "check": "page",
+    "signup": "https://console.groq.com/keys",
+    "env": "GROQ_API_KEY",
+    "privacy": "No retention by default according to Groq.",
+    "limits": "Per-model limits on the console page.",
+    "url": "https://console.groq.com/docs/rate-limits",
+    "verified": "2026-12-19",
+    "status": "listed",
+    "account": "Free account, no card",
+    "steps": [
+      "Create a free account and generate a key.",
+      "Set GROQ_API_KEY and select a model."
+    ]
+  },
+  "gemini": {
+    "name": "Gemini",
+    "check": "page",
+    "signup": "https://aistudio.google.com/apikey",
+    "env": "GEMINI_API_KEY",
+    "privacy": "Google may use free requests for improvements and human review outside the EEA, Switzerland and UK.",
+    "limits": "Shown per project in AI Studio.",
+    "url": "https://ai.google.dev/gemini-api/docs/rate-limits",
+    "verified": "2026-12-19",
+    "status": "listed",
+    "account": "Account and key",
+    "steps": [
+      "Sign in to Google AI Studio and create a project key.",
+      "Set GEMINI_API_KEY and select a free-tier model."
+    ]
+  },
+  "mistral": {
+    "name": "Mistral",
+    "check": "page",
+    "signup": "https://console.mistral.ai/",
+    "env": "MISTRAL_API_KEY",
+    "privacy": "Free use requires training opt-in.",
+    "limits": "Experiment plan lists 1 request per second, 500,000 tokens per minute and 1 billion per month. Confirm free access first.",
+    "url": "https://help.mistral.ai/en/articles/225174-what-are-the-limits-of-the-free-tier",
+    "verified": "2026-12-19",
+    "status": "unclear",
+    "account": "Account, phone verification and training opt-in",
+    "steps": [
+      "Verify your phone and review the Experiment plan training terms.",
+      "Confirm free access, set MISTRAL_API_KEY and select a model."
+    ]
+  },
+  "github": {
+    "name": "GitHub Models",
+    "check": "page",
+    "signup": "https://github.com/settings/tokens",
+    "env": "GITHUB_TOKEN",
+    "privacy": "Privacy terms have not been checked.",
+    "limits": "Copilot Free lists 150 requests per day for low-tier models and 50 for high-tier models.",
+    "url": "https://docs.github.com/en/github-models/use-github-models/prototyping-with-ai-models",
+    "verified": "2026-12-19",
+    "status": "listed",
+    "account": "Account and key",
+    "steps": [
+      "Create a GitHub token with Models access.",
+      "Set GITHUB_TOKEN and choose an available model."
+    ]
+  },
+  "cerebras": {
+    "name": "Cerebras",
+    "check": "page",
+    "signup": "https://cloud.cerebras.ai/",
+    "env": "CEREBRAS_API_KEY",
+    "privacy": "Privacy terms have not been checked.",
+    "limits": "Per-model free trial limits. Availability unclear.",
+    "url": "https://inference-docs.cerebras.ai/support/rate-limits",
+    "verified": "2026-12-19",
+    "status": "unclear",
+    "account": "Account, card likely",
+    "steps": [
+      "Check whether your account qualifies for a trial.",
+      "Finder only. No engine preset is available."
+    ]
+  },
+  "students": {
+    "name": "Student credits",
+    "check": "page",
+    "signup": "https://azure.microsoft.com/en-us/free/students/",
+    "env": null,
+    "privacy": "Varies by provider.",
+    "limits": "Apply and wait. Credit amounts vary.",
+    "url": "https://azure.microsoft.com/en-us/free/students/",
+    "verified": "2026-12-19",
+    "status": "unclear",
+    "account": "Student proof",
+    "steps": [
+      "Check eligibility for Azure for Students, Mistral or the YC student pack.",
+      "Apply with student proof and wait for approval."
+    ]
+  },
+  "startups": {
+    "name": "Startup credits",
+    "check": "page",
+    "signup": "https://cloud.google.com/startup",
+    "env": null,
+    "privacy": "Varies by provider.",
+    "limits": "Apply and wait. Credit amounts vary.",
+    "url": "https://cloud.google.com/startup",
+    "verified": "2026-12-19",
+    "status": "unclear",
+    "account": "Company",
+    "steps": [
+      "Check the Google, OpenAI, AWS or Microsoft startup programmes.",
+      "Apply with company details and wait for approval."
+    ]
+  }
+}

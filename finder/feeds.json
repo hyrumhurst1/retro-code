@@ -1,0 +1,644 @@
+{
+  "keywords": [
+    "free",
+    "free tier",
+    "credits",
+    "trial",
+    "stealth",
+    ":free",
+    "no cost"
+  ],
+  "feeds": [
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "kind": "models-api",
+      "url": "https://openrouter.ai/api/v1/models",
+      "signal": "Free prices, price changes and possible stealth launches",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA NIM",
+      "kind": "models-api",
+      "url": "https://integrate.api.nvidia.com/v1/models",
+      "signal": "NIM listings and trial leads",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel AI Gateway",
+      "kind": "models-api",
+      "url": "https://ai-gateway.vercel.sh/v1/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "kilo",
+      "name": "Kilo Gateway",
+      "kind": "models-api",
+      "url": "https://api.kilo.ai/api/gateway/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "sambanova",
+      "name": "SambaNova Cloud",
+      "kind": "models-api",
+      "url": "https://api.sambanova.ai/v1/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Inference Providers",
+      "kind": "models-api",
+      "url": "https://router.huggingface.co/v1/models",
+      "signal": "Live providers with free inference",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras Inference",
+      "kind": "models-api",
+      "url": "https://api.cerebras.ai/public/v1/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "deepinfra",
+      "name": "DeepInfra",
+      "kind": "models-api",
+      "url": "https://api.deepinfra.com/v1/openai/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "novita",
+      "name": "Novita AI",
+      "kind": "models-api",
+      "url": "https://api.novita.ai/v3/openai/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "chutes",
+      "name": "Chutes",
+      "kind": "models-api",
+      "url": "https://llm.chutes.ai/v1/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "ollama-cloud",
+      "name": "Ollama Cloud",
+      "kind": "models-api",
+      "url": "https://ollama.com/api/tags",
+      "signal": "Cloud model availability",
+      "parse": "models",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "modelscope",
+      "name": "ModelScope",
+      "kind": "models-api",
+      "url": "https://api-inference.modelscope.cn/v1/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "synthetic",
+      "name": "Synthetic",
+      "kind": "models-api",
+      "url": "https://api.synthetic.new/openai/v1/models",
+      "signal": "Subscription model changes",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "featherless",
+      "name": "Featherless",
+      "kind": "models-api",
+      "url": "https://api.featherless.ai/v1/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "inception",
+      "name": "Inception",
+      "kind": "models-api",
+      "url": "https://api.inceptionlabs.ai/v1/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "inference-net",
+      "name": "Inference.net",
+      "kind": "models-api",
+      "url": "https://api.inference.net/v1/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "publicai",
+      "name": "Public AI",
+      "kind": "models-api",
+      "url": "https://api.publicai.co/v1/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "poe",
+      "name": "Poe",
+      "kind": "models-api",
+      "url": "https://api.poe.com/v1/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "pollinations",
+      "name": "Pollinations",
+      "kind": "models-api",
+      "url": "https://gen.pollinations.ai/text/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "array",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "ibm",
+      "name": "IBM watsonx.ai",
+      "kind": "models-api",
+      "url": "https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-05-31&limit=200",
+      "signal": "Watson foundation models",
+      "parse": "resources",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "gpt4all",
+      "name": "GPT4All",
+      "kind": "models-api",
+      "url": "https://raw.githubusercontent.com/nomic-ai/gpt4all/main/gpt4all-chat/metadata/models3.json",
+      "signal": "Local model downloads",
+      "parse": "array",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "hack-club",
+      "name": "Hack Club AI",
+      "kind": "models-api",
+      "url": "https://ai.hackclub.com/proxy/v1/models",
+      "signal": "Student routes and listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "requesty",
+      "name": "Requesty",
+      "kind": "models-api",
+      "url": "https://router.requesty.ai/v1/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "zenmux",
+      "name": "ZenMux",
+      "kind": "models-api",
+      "url": "https://zenmux.ai/api/v1/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "cortecs",
+      "name": "Cortecs",
+      "kind": "models-api",
+      "url": "https://api.cortecs.ai/v1/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "ovhcloud",
+      "name": "OVHcloud AI Endpoints",
+      "kind": "models-api",
+      "url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "qiniu-ai",
+      "name": "Qiniu",
+      "kind": "models-api",
+      "url": "https://api.qnaigc.com/v1/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "regolo-ai",
+      "name": "Regolo AI",
+      "kind": "models-api",
+      "url": "https://api.regolo.ai/v1/models",
+      "signal": "New model IDs and changes to listed prices",
+      "parse": "data",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "groq",
+      "name": "GroqCloud",
+      "kind": "models-api",
+      "url": "https://api.groq.com/openai/v1/models",
+      "signal": "Account model availability and free-tier leads",
+      "parse": "data",
+      "needs_key": true,
+      "env": "GROQ_API_KEY",
+      "auth": "bearer",
+      "source": "provider"
+    },
+    {
+      "id": "gemini",
+      "name": "Google AI Studio",
+      "kind": "models-api",
+      "url": "https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000",
+      "signal": "Account model availability and free-tier leads",
+      "parse": "models",
+      "needs_key": true,
+      "env": "GEMINI_API_KEY",
+      "auth": "x-goog-api-key",
+      "source": "provider"
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare Workers AI",
+      "kind": "models-api",
+      "url": "https://api.cloudflare.com/client/v4/accounts/{CLOUDFLARE_ACCOUNT_ID}/ai/models/search?per_page=100",
+      "signal": "Account model availability and free-tier leads",
+      "parse": "result",
+      "needs_key": true,
+      "env": "CLOUDFLARE_API_TOKEN",
+      "auth": "bearer",
+      "account_env": "CLOUDFLARE_ACCOUNT_ID",
+      "source": "provider"
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral La Plateforme",
+      "kind": "models-api",
+      "url": "https://api.mistral.ai/v1/models",
+      "signal": "Account model availability and free-tier leads",
+      "parse": "data",
+      "needs_key": true,
+      "env": "MISTRAL_API_KEY",
+      "auth": "bearer",
+      "source": "provider"
+    },
+    {
+      "id": "together",
+      "name": "Together AI",
+      "kind": "models-api",
+      "url": "https://api.together.xyz/v1/models",
+      "signal": "Account model availability and free-tier leads",
+      "parse": "array",
+      "needs_key": true,
+      "env": "TOGETHER_API_KEY",
+      "auth": "bearer",
+      "source": "provider"
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "kind": "models-api",
+      "url": "https://api.cohere.com/v1/models",
+      "signal": "Account model availability and free-tier leads",
+      "parse": "models",
+      "needs_key": true,
+      "env": "COHERE_API_KEY",
+      "auth": "bearer",
+      "source": "provider"
+    },
+    {
+      "id": "siliconflow",
+      "name": "SiliconFlow",
+      "kind": "models-api",
+      "url": "https://api.siliconflow.com/v1/models",
+      "signal": "Account model availability and free-tier leads",
+      "parse": "data",
+      "needs_key": true,
+      "env": "SILICONFLOW_API_KEY",
+      "auth": "bearer",
+      "source": "provider"
+    },
+    {
+      "id": "fireworks",
+      "name": "Fireworks AI",
+      "kind": "models-api",
+      "url": "https://api.fireworks.ai/inference/v1/models",
+      "signal": "Account model availability and free-tier leads",
+      "parse": "data",
+      "needs_key": true,
+      "env": "FIREWORKS_API_KEY",
+      "auth": "bearer",
+      "source": "provider"
+    },
+    {
+      "id": "scaleway",
+      "name": "Scaleway",
+      "kind": "models-api",
+      "url": "https://api.scaleway.ai/v1/models",
+      "signal": "Account model availability and free-tier leads",
+      "parse": "data",
+      "needs_key": true,
+      "env": "SCALEWAY_API_KEY",
+      "auth": "bearer",
+      "source": "provider"
+    },
+    {
+      "id": "nebius",
+      "name": "Nebius Token Factory",
+      "kind": "models-api",
+      "url": "https://api.tokenfactory.nebius.com/v1/models",
+      "signal": "Account model availability and free-tier leads",
+      "parse": "data",
+      "needs_key": true,
+      "env": "NEBIUS_API_KEY",
+      "auth": "bearer",
+      "source": "provider"
+    },
+    {
+      "id": "or-news",
+      "name": "OpenRouter announcements",
+      "kind": "rss",
+      "url": "https://openrouter.ai/blog/feed.xml",
+      "signal": "Stealth launches and changes to free variants",
+      "parse": "rss",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "rss-github",
+      "name": "GitHub changelog RSS",
+      "kind": "rss",
+      "url": "https://blog.github.com/changelog/feed/",
+      "signal": "Filter for Models, Education and Copilot.",
+      "parse": "rss",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "rss-cf",
+      "name": "Cloudflare blog RSS",
+      "kind": "rss",
+      "url": "https://blog.cloudflare.com/rss/",
+      "signal": "Filter for Workers AI and developer credits.",
+      "parse": "rss",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "rss-hf",
+      "name": "Hugging Face blog RSS",
+      "kind": "rss",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "signal": "Filter for inference and launch offers.",
+      "parse": "rss",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "cf-news",
+      "name": "Workers AI changelog",
+      "kind": "rss",
+      "url": "https://developers.cloudflare.com/changelog/rss/workers-ai.xml",
+      "signal": "Model releases and pricing",
+      "parse": "rss",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "gemini-blog",
+      "name": "Google Gemini",
+      "kind": "rss",
+      "url": "https://blog.google/products-and-platforms/products/gemini/rss/",
+      "signal": "Gemini launches and trials",
+      "parse": "rss",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "google-dev",
+      "name": "Google Developers",
+      "kind": "rss",
+      "url": "https://developers.googleblog.com/feeds/posts/default/",
+      "signal": "Developer programs and credits",
+      "parse": "rss",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "nvidia-blog",
+      "name": "NVIDIA Developer",
+      "kind": "atom",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "signal": "NIM releases and developer access",
+      "parse": "atom",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "vercel-news",
+      "name": "Vercel",
+      "kind": "atom",
+      "url": "https://vercel.com/atom",
+      "signal": "Gateway releases and free tiers",
+      "parse": "atom",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "ollama-blog",
+      "name": "Ollama blog",
+      "kind": "rss",
+      "url": "https://ollama.com/blog/rss.xml",
+      "signal": "Local and cloud model launches",
+      "parse": "rss",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI news",
+      "kind": "rss",
+      "url": "https://openai.com/news/rss.xml",
+      "signal": "Model announcements and credits",
+      "parse": "rss",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "aws-blog",
+      "name": "AWS Machine Learning",
+      "kind": "rss",
+      "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "signal": "Bedrock launches and credits",
+      "parse": "rss",
+      "needs_key": false,
+      "source": "provider"
+    },
+    {
+      "id": "gh-cloud",
+      "name": "GitHub list of free infrastructure",
+      "kind": "atom",
+      "url": "https://github.com/ripienaar/free-for-dev/commits/HEAD.atom",
+      "signal": "Find developer cloud allowances and follow the provider terms.",
+      "parse": "atom",
+      "needs_key": false,
+      "source": "community"
+    },
+    {
+      "id": "gh-ai",
+      "name": "GitHub AI application examples",
+      "kind": "atom",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commits/HEAD.atom",
+      "signal": "Identify inference providers in example projects.",
+      "parse": "atom",
+      "needs_key": false,
+      "source": "community"
+    },
+    {
+      "id": "gh-litellm",
+      "name": "LiteLLM releases",
+      "kind": "atom",
+      "url": "https://github.com/BerriAI/litellm/releases.atom",
+      "signal": "Check for new providers and price corrections.",
+      "parse": "atom",
+      "needs_key": false,
+      "source": "community"
+    },
+    {
+      "id": "gh-kilo",
+      "name": "Kilo releases",
+      "kind": "atom",
+      "url": "https://github.com/Kilo-Org/kilocode/releases.atom",
+      "signal": "Watch client requirements and model changes.",
+      "parse": "atom",
+      "needs_key": false,
+      "source": "community"
+    },
+    {
+      "id": "ollama-rss",
+      "name": "Ollama release feed (Atom)",
+      "kind": "atom",
+      "url": "https://github.com/ollama/ollama/releases.atom",
+      "signal": "Track support for local models.",
+      "parse": "atom",
+      "needs_key": false,
+      "source": "community"
+    },
+    {
+      "id": "llama-rss",
+      "name": "Llama.cpp release feed (Atom)",
+      "kind": "atom",
+      "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
+      "signal": "Watch model format and server changes.",
+      "parse": "atom",
+      "needs_key": false,
+      "source": "community"
+    },
+    {
+      "id": "newsletter-simon",
+      "name": "Simon Willison newsletter",
+      "kind": "atom",
+      "url": "https://simonwillison.net/atom/everything/",
+      "signal": "Watch model releases and independent developer notes.",
+      "parse": "atom",
+      "needs_key": false,
+      "source": "community"
+    },
+    {
+      "id": "newsletter-credit",
+      "name": "Free API credit roundup",
+      "kind": "rss",
+      "url": "https://buttondown.com/quanqiugou/rss",
+      "signal": "Compare new-user credit reports with provider billing pages.",
+      "parse": "rss",
+      "needs_key": false,
+      "source": "community"
+    },
+    {
+      "id": "newsletter-code",
+      "name": "Latent Space newsletter",
+      "kind": "rss",
+      "url": "https://latent.space/feed",
+      "signal": "Watch model launches and developer events.",
+      "parse": "rss",
+      "needs_key": false,
+      "source": "community"
+    },
+    {
+      "id": "models-dev",
+      "name": "Models.dev",
+      "kind": "json",
+      "url": "https://models.dev/api.json",
+      "signal": "Community model names and free variants",
+      "parse": "registry",
+      "needs_key": false,
+      "source": "community"
+    },
+    {
+      "id": "devpost",
+      "name": "Devpost AI hackathons",
+      "kind": "json",
+      "url": "https://devpost.com/api/hackathons?search=AI",
+      "signal": "Hackathon credits and trials",
+      "parse": "hackathons",
+      "needs_key": false,
+      "source": "community"
+    }
+  ]
+}

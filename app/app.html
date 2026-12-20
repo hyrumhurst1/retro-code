@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; frame-src 'self' about:">
+<title>RETRO CODE</title>
+<link rel="stylesheet" href="retro-code.css">
+<link rel="stylesheet" href="retro-code-v4.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="room"></div>
+<canvas id="field"></canvas>
+<div class="grain"></div>
+<div class="app">
+  <header class="topbar winbar">
+    <div class="brand" aria-label="RETRO CODE">
+      <svg class="mark" viewBox="0 0 13 11" shape-rendering="crispEdges"><path fill="currentColor" d="M1 0h11v1h1v7h-1v1H1V8H0V1h1z"/><path fill="var(--bar)" d="M2 2h9v5H2z"/><path fill="var(--accent)" d="M3 3h2v1H3z M3 5h4v1H3z"/><path fill="currentColor" d="M4 9h5v1h1v1H3v-1h1z"/></svg>
+      <svg width="144" height="18" viewBox="0 0 144 18" fill="currentColor" fill-rule="evenodd">
+        <path id="r" d="M0 1h12l3 3v6l-3 2 4 5h-6l-4-6H5v6H0zM5 5v3h5V5z"/>
+        <path id="e" d="M17 1h13v4h-8v2h7v4h-7v2h8v4H17z"/>
+        <path d="M31 1h15v4h-5v12h-5V5h-5z"/>
+        <use href="#r" x="47"/><path id="o" d="M67 1h10l3 3v10l-3 3H67l-3-3V4zM69 5v8h6V5z"/>
+        <g fill="var(--brand-blue)" transform="translate(5 0) scale(.91 1)">
+          <path d="M89 1h12v4H91v8h10v4H89l-3-3V4z"/><use href="#o" x="39"/>
+          <path d="M121 1h11l4 4v8l-4 4h-11zM126 5v8h5V5z"/><use href="#e" x="121"/>
+        </g>
+      </svg>
+    </div>
+    <span class="stripes"></span><div class="location"></div><span class="stripes"></span>
+    <button class="box min" data-do="window" data-v="min" aria-label="Minimize"></button>
+    <button class="box max" data-do="window" data-v="max" aria-label="Maximize or restore"></button>
+    <button class="box close" data-do="window" data-v="close" aria-label="Close"></button>
+  </header>
+  <aside class="side"></aside>
+  <main class="main" id="main"></main>
+  <footer class="statusbar"></footer>
+</div>
+<dialog class="win" id="modal"></dialog>
+<div id="toast" role="status" hidden></div>
+<template id="t-chat">
+  <div class="chat">
+    <div class="thread">
+      <div class="msgs" role="log"></div>
+      <div class="composer">
+        <textarea rows="2" class="in" placeholder="Ask for a change, or type / for commands" aria-label="Message"></textarea>
+        <div class="row">
+          <button class="btn ghost attach" data-do="attach">@ file</button>
+          <button class="btn ghost" data-do="agentFree">/free</button>
+          <span class="sp"></span><button class="muted mono clip" data-do="picker"></button>
+          <button class="send" data-do="send" aria-label="Send"></button>
+        </div>
+      </div>
+    </div>
+    <div class="changes"></div>
+  </div>
+</template>
+<template id="t-free">
+  <div class="page">
+    <div class="hero">
+      <div><div class="hl">What's free <span class="acc">right now</span></div><p></p></div>
+      <span class="sp"></span><button class="btn" data-do="offers">New offers</button>
+      <button class="btn" data-do="scan">Sweep again</button>
+    </div>
+    <div class="sweep"></div>
+    <div class="cards"></div>
+    <div class="win tablewin"><table class="ftable"></table></div>
+    <div id="other"></div>
+  </div>
+</template>
+<template id="t-setup">
+  <div class="hl">Pick a <span class="acc">free</span> model</div>
+  <p>Local models stay on your PC and need no account. Online models need a key you paste in once.</p>
+  <div class="choices"></div><div class="checks"></div>
+</template>
+<template id="t-folder">
+  <div class="hl">Open a <span class="acc">folder</span></div>
+  <div class="drop"><div>
+    <div class="type">Drop a folder here</div>
+    <button class="btn go" data-do="folder" data-v="choose">Choose folder</button>
+    <p>Pick one project. You decide what the agent can do next.</p>
+  </div></div>
+  <div class="recent"></div>
+</template>
+<template id="t-perms">
+  <div class="hl">What can it do <span class="acc">on its own?</span></div>
+  <p>You can change this any time in Settings. Review file edits as they happen.</p>
+  <div class="choices single"></div>
+</template>
+<template id="t-settings">
+  <div class="settings"><div class="snav"></div><div class="body"></div></div>
+</template>
+<script src="dotfield.js"></script>
+<script src="renderer.js"></script>
+<script src="finder.js"></script>
+<script src="chat.js"></script>
+<script src="settings.js"></script>
+<script src="actions.js"></script>
+</body>
+</html>

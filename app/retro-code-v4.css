@@ -1,0 +1,147 @@
+/* RETRO CODE v4: v3 tokens, with the SHAPES of the locked retro kit (retro.css .win, .win-bar, .win-box, .win-btn, .win-scroll, .chip, .recess, .seam)
+   with softer grain. Loaded after retro-code.css. */
+
+[data-mode="dark"] {
+  --frame: color-mix(in oklab, var(--k-cream), var(--k-room) 38%);
+  --frame-hi: color-mix(in oklab, var(--k-cream), var(--k-room) 20%);
+  --win-body: color-mix(in oklab, var(--k-room), var(--k-cream) 4%);
+  --win-offset: color-mix(in oklab, var(--k-room), var(--k-cream) 9%);
+  --bar: color-mix(in oklab, var(--k-room), var(--k-cream) 7%);
+  --grain: .14; --scan: .10;
+  --well: #0c0e0d; --well-text: #7fb3e3;
+}
+[data-mode="light"] {
+  --frame: var(--k-ink); --frame-hi: var(--k-ink);
+  --win-body: color-mix(in oklab, var(--k-cream), #fff 55%);
+  --win-offset: var(--cream-lo);
+  --bar: var(--k-cream);
+  --grain: .10; --scan: 0;
+  --well: #1b1f1d; --well-text: #8cc0ee;
+}
+
+/* ---------- Texture: light paper and surface grain ---------- */
+.grain { opacity: var(--grain); }
+.side, .win, .statusbar, .composer, .palette {
+  background-image:
+
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='p'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' seed='9'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .42  0 0 0 0 .32  0 0 0 .5 0'/></filter><rect width='220' height='220' filter='url(%23p)' opacity='.13'/></svg>"); }
+
+.paper { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='p'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' seed='4'/><feColorMatrix values='0 0 0 0 .16  0 0 0 0 .12  0 0 0 0 .08  0 0 0 .55 0'/></filter><rect width='220' height='220' filter='url(%23p)' opacity='.12'/></svg>"); }
+
+/* ---------- No video devices in an app ---------- */
+.hl {  }
+.hl .acc { color: inherit; }
+.hl .acc::after { display: none; }
+
+/* ---------- Window: kit .win with .offset, striped .win-bar, square .win-box / .win-btn ---------- */
+.win { background-color: var(--win-body); border: 2px solid var(--frame); border-radius: 3px; overflow: visible;  }
+.win::before { content: ""; position: absolute; left: 8px; top: 8px; right: -10px; bottom: -10px; z-index: -1; background: var(--win-offset); border: 2px solid var(--frame); border-radius: 3px; }
+.main > .win, .palette { isolation: isolate; }
+.main { padding: 14px 26px 16px 16px; }
+.winbar { height: 32px; background: var(--bar); border-bottom: 2px solid var(--frame); gap: 8px; padding: 0 8px; }
+.winbar .stripes { height: 14px; opacity: 1; }
+.winbar .box { width: 16px; height: 16px; border: 2px solid var(--frame); border-radius: 0; background: var(--bar); position: relative; }
+.winbar .box.min::after { content: ""; position: absolute; left: 2px; right: 2px; bottom: 2px; height: 2px; background: var(--frame); }
+.winbar .box.max::after { content: ""; position: absolute; left: 2px; right: 2px; top: 2px; height: 4px; background: var(--frame); }
+.winbar .ttl { background: var(--bar); padding: 0 6px; font: 700 12.5px/1 var(--f-ui); color: var(--text); letter-spacing: .01em; }
+.winbar .ttl em { font-family: var(--f-type); font-weight: 700; }
+.chat, .settings, .page { border-radius: 0 0 2px 2px; overflow: hidden; }
+
+/* ---------- Scroll bar: kit .win-scroll, vertical ---------- */
+
+
+.thread, .changes, .page { position: relative; }
+.msgs { padding-right: 46px; }
+
+/* ---------- Dividers: kit .seam (dark line with a light lip) ---------- */
+.thread { border-right: 2px solid var(--frame); }
+.changes .head, .files { border-bottom: 2px solid var(--frame); }
+.side { border-right: 2px solid var(--frame); }
+.statusbar { border-top: 2px solid var(--frame); }
+
+/* ---------- Buttons: kit .chip shape, 2 px frame, hard offset shadow, press state ---------- */
+.btn { height: 30px; border-radius: 3px; border: 2px solid var(--frame); background: var(--bar); color: var(--text); box-shadow: 3px 3px 0 var(--frame); font-weight: 600; }
+.btn:active { transform: translate(2px,2px); box-shadow: 1px 1px 0 var(--frame); }
+.btn.go { background: var(--k-accent); color: #fff; border-color: var(--frame); box-shadow: 3px 3px 0 var(--frame); }
+.btn.ghost { background: transparent; box-shadow: none; border-style: solid; }
+.paper .btn { border: 2px solid var(--k-ink); box-shadow: 3px 3px 0 var(--k-ink); background: color-mix(in oklab, var(--k-cream), #fff 35%); color: var(--k-ink); }
+.paper .btn.go { background: var(--k-accent); color: #fff; }
+.send { border-radius: 3px; border: 2px solid var(--frame); box-shadow: 3px 3px 0 var(--frame); }
+kbd { border-radius: 2px; border: 1.5px solid var(--frame); box-shadow: 0 2px 0 var(--frame); background: var(--bar); }
+
+/* Segmented switch: a row of kit keys */
+.seg { border-radius: 3px; border: 2px solid var(--frame); padding: 0; background: var(--bar); box-shadow: 3px 3px 0 var(--frame); }
+.seg i { border-radius: 0; padding: 4px 12px; font-weight: 600; }
+.seg i + i { border-left: 2px solid var(--frame); }
+.seg i.on { background: var(--frame); color: var(--bar); box-shadow: inset 0 2px 0 rgba(0,0,0,.25); }
+
+/* Inputs: recessed (kit .recess) */
+.composer { border: 2px solid var(--frame); border-radius: 3px; background-color: var(--win-body); box-shadow: 4px 4px 0 var(--frame); }
+.composer .in { margin: 8px; border-radius: 2px; background: color-mix(in oklab, var(--win-body), #000 22%);  padding: 12px 14px; }
+[data-mode="light"] .composer .in { background: color-mix(in oklab, var(--k-cream), #fff 70%);  }
+.keyfield { border-radius: 2px; border: 2px solid var(--frame); background: color-mix(in oklab, var(--win-body), #000 18%);  }
+[data-mode="light"] .keyfield { background: #fff;  }
+
+/* ---------- Small parts, each designed ---------- */
+/* LCD well: a tiny CRT screen for counters (kit .screen + .screen-lines) */
+.lcd { display: inline-flex; align-items: baseline; gap: 5px; padding: 3px 8px 2px; border-radius: 3px; background: var(--well); border: 2px solid var(--frame);
+  
+
+  font: 400 20px/1 var(--f-pix); color: var(--well-text);  }
+.lcd small { font: 400 13px/1 var(--f-pix); color: color-mix(in oklab, var(--well-text), transparent 40%); }
+.nav .badge, .src .n, .modelchip .free, .ftable .new { all: unset; }
+
+/* Pixel monogram tile for each provider (drawn on the kit pixel grid) */
+
+
+/* Stamp: badges and state marks, typewriter on a framed label */
+.stamp { display: inline-flex; align-items: center; gap: 5px; padding: 2px 7px; border: 1.5px solid currentColor; border-radius: 2px; font: 700 11.5px/1.2 var(--f-type); letter-spacing: .03em; white-space: nowrap; }
+.stamp.blue { color: var(--accent); } .stamp.amber { color: var(--k-amber); }
+.paper .stamp { color: color-mix(in oklab, var(--k-ink), transparent 30%); }
+.paper .stamp.blue { color: var(--accent-deep); } .paper .stamp.amber { color: #94600f; }
+.stamp svg { width: 10px; height: 10px; shape-rendering: crispEdges; }
+.tag { border-radius: 2px; border-width: 1.5px; font-family: var(--f-type); font-weight: 700; }
+
+/* Sidebar nav: framed key when on */
+.nav { border-radius: 3px; }
+.nav.on { background: var(--bar); box-shadow: 0 0 0 2px var(--frame), 3px 3px 0 2px var(--frame); }
+.modelchip { border: 2px solid var(--frame); border-radius: 3px; background-color: var(--win-body); box-shadow: 3px 3px 0 var(--frame); align-items: center; }
+
+/* Provider sweep chips: framed tiles */
+.src { border: 2px solid var(--frame); border-radius: 3px; background: var(--bar); box-shadow: 2px 2px 0 var(--frame); gap: 8px; padding: 3px 8px 3px 4px !important; height: 34px; }
+
+.src.off { opacity: .6; }
+
+/* File tabs in the changes pane: kit tab shapes */
+.files { flex-direction: row; gap: 0; padding: 8px 10px 0; align-items: flex-end; }
+.file { border: 2px solid var(--frame); border-bottom: 0; border-radius: 3px 3px 0 0; margin-right: -2px; padding: 6px 10px; background: color-mix(in oklab, var(--bar), #000 12%); }
+.file.on { background: var(--win-body); position: relative; top: 2px; padding-bottom: 8px; }
+
+/* Diff, finder cards: kit paper with a hard edge */
+.paper { border: 2px solid var(--k-ink); box-shadow: 5px 5px 0 var(--frame); }
+[data-mode="light"] .paper { box-shadow: 5px 5px 0 var(--k-ink); }
+.diff { border-radius: 4px; }
+.fcard { border-radius: 10px; }
+.diff .dh { border-bottom: 2px solid var(--k-ink); background: color-mix(in oklab, var(--k-cream), var(--k-ink) 6%); border-radius: 2px 2px 0 0; }
+
+.diff .dh > * { background: color-mix(in oklab, var(--k-cream), var(--k-ink) 6%); padding: 0 6px; }
+.diff .dh .sp { background: none; }
+.step { border: 2px solid var(--frame); border-radius: 3px; background: var(--bar); }
+.u { border: 2px solid var(--frame); border-radius: 3px; box-shadow: 3px 3px 0 var(--frame); background: var(--bar); }
+.a code { border-radius: 2px; border: 1.5px solid var(--frame); background: var(--bar); }
+.choice { border: 2px solid var(--k-ink); border-radius: 4px; box-shadow: 3px 3px 0 var(--k-ink); }
+.choice.on { box-shadow: 3px 3px 0 var(--k-ink), inset 0 0 0 2px var(--k-accent); border-color: var(--k-ink); }
+.drop { border: 2px dashed var(--k-ink); border-radius: 4px; }
+.ftable th { border-bottom: 2px solid var(--frame); }
+.tablewin { flex: none; }
+.palette { width: 660px; }
+.palette .it.on { background: var(--k-accent); color: #fff; box-shadow: none; border-radius: 2px; }
+.palette .it.on svg, .palette .it.on .d { color: #fff; }
+.palette .it.on kbd { color: #fff; border-color: #fff; background: transparent; box-shadow: none; }
+.palette .q { border-bottom: 2px solid var(--frame); }
+.palette .foot { border-top: 2px solid var(--frame); }
+.setrow { border-bottom: 1px dashed color-mix(in oklab, var(--frame), transparent 40%); }
+.settings .snav { border-right: 2px solid var(--frame); }
+
+.modelchip { gap: 9px; padding: 8px; }
+.modelchip .m { font-size: 12px; }

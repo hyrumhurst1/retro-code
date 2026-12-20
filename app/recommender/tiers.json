@@ -1,0 +1,11 @@
+[
+  { "id": "cpu", "label": "CPU only", "type": "cpu", "ramGB": 8, "vramGB": 0 },
+  { "id": "gpu-6", "label": "6 GB VRAM", "type": "gpu", "ramGB": 8, "vramGB": 6 },
+  { "id": "gpu-8", "label": "8 GB VRAM", "type": "gpu", "ramGB": 8, "vramGB": 8 },
+  { "id": "gpu-12", "label": "12 GB VRAM", "type": "gpu", "ramGB": 8, "vramGB": 12 },
+  { "id": "gpu-16", "label": "16 GB VRAM", "type": "gpu", "ramGB": 8, "vramGB": 16 },
+  { "id": "gpu-24", "label": "24 GB+ VRAM", "type": "gpu", "ramGB": 8, "vramGB": 24 },
+  { "id": "apple-16", "label": "16 GB unified", "type": "apple", "ramGB": 16, "vramGB": 0 },
+  { "id": "apple-32", "label": "32 GB unified", "type": "apple", "ramGB": 32, "vramGB": 0 },
+  { "id": "apple-64", "label": "64 GB unified", "type": "apple", "ramGB": 64, "vramGB": 0 }
+]

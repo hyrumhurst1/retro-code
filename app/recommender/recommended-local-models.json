@@ -1,0 +1,416 @@
+[
+  {
+    "model": "Qwen3.5 0.8B",
+    "tag": "qwen3.5:0.8b-q8_0",
+    "quantization": "Q8_0",
+    "downloadGB": 1,
+    "minVramGB": 2.4,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["chat"],
+    "tiers": ["cpu"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/qwen3.5/tags",
+      "quantization": "https://ollama.com/library/qwen3.5:0.8b-q8_0",
+      "card": "https://huggingface.co/Qwen/Qwen3.5-0.8B"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Qwen3.5 2B",
+    "tag": "qwen3.5:2b-q4_K_M",
+    "quantization": "Q4_K_M",
+    "downloadGB": 1.9,
+    "minVramGB": 3.3,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["coding", "chat"],
+    "tiers": ["cpu"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/qwen3.5/tags",
+      "quantization": "https://ollama.com/library/qwen3.5:2b-q4_K_M",
+      "card": "https://huggingface.co/Qwen/Qwen3.5-2B"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Qwen3 VL 2B Instruct",
+    "tag": "qwen3-vl:2b-instruct-q4_K_M",
+    "quantization": "Q4_K_M",
+    "downloadGB": 1.9,
+    "minVramGB": 3.3,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["vision"],
+    "tiers": ["cpu"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/qwen3-vl/tags",
+      "quantization": "https://ollama.com/library/qwen3-vl:2b-instruct-q4_K_M",
+      "card": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Qwen3.5 4B",
+    "tag": "qwen3.5:4b-q4_K_M",
+    "quantization": "Q4_K_M",
+    "downloadGB": 3.3,
+    "minVramGB": 4.7,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["coding", "chat"],
+    "tiers": ["gpu-6"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/qwen3.5/tags",
+      "quantization": "https://ollama.com/library/qwen3.5:4b-q4_K_M",
+      "card": "https://huggingface.co/Qwen/Qwen3.5-4B"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Qwen3 VL 4B Instruct",
+    "tag": "qwen3-vl:4b-instruct-q4_K_M",
+    "quantization": "Q4_K_M",
+    "downloadGB": 3.3,
+    "minVramGB": 4.7,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["vision"],
+    "tiers": ["gpu-6"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/qwen3-vl/tags",
+      "quantization": "https://ollama.com/library/qwen3-vl:4b-instruct-q4_K_M",
+      "card": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Gemma 4 E2B IT",
+    "tag": "gemma4:e2b-it-q4_K_M",
+    "quantization": "Q4_K_M",
+    "downloadGB": 4.6,
+    "minVramGB": 6,
+    "minRamGB": 8,
+    "contextTokens": 131072,
+    "goals": ["vision", "chat"],
+    "tiers": ["gpu-6"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/gemma4/tags",
+      "quantization": "https://ollama.com/library/gemma4:e2b-it-q4_K_M",
+      "card": "https://huggingface.co/google/gemma-4-E2B-it"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Qwen3 VL 8B Instruct",
+    "tag": "qwen3-vl:8b-instruct",
+    "quantization": "Q4_K_M",
+    "downloadGB": 6.2,
+    "minVramGB": 7.6,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["vision"],
+    "tiers": ["gpu-8", "gpu-16"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/qwen3-vl/tags",
+      "quantization": "https://ollama.com/library/qwen3-vl:8b-instruct",
+      "card": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Qwen3 VL 8B Thinking",
+    "tag": "qwen3-vl:8b",
+    "quantization": "Q4_K_M",
+    "downloadGB": 6.2,
+    "minVramGB": 7.6,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["vision"],
+    "tiers": ["gpu-8", "gpu-16"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/qwen3-vl/tags",
+      "quantization": "https://ollama.com/library/qwen3-vl:8b",
+      "card": "https://huggingface.co/Qwen/Qwen3-VL-8B-Thinking"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Qwen3.5 9B",
+    "tag": "qwen3.5:9b-q4_K_M",
+    "quantization": "Q4_K_M",
+    "downloadGB": 6.6,
+    "minVramGB": 8,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["coding", "chat"],
+    "tiers": ["gpu-8"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/qwen3.5/tags",
+      "quantization": "https://ollama.com/library/qwen3.5:9b-q4_K_M",
+      "card": "https://huggingface.co/Qwen/Qwen3.5-9B"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Gemma 4 E4B IT",
+    "tag": "gemma4:e4b-it-q4_K_M",
+    "quantization": "Q4_K_M",
+    "downloadGB": 6.6,
+    "minVramGB": 8,
+    "minRamGB": 8,
+    "contextTokens": 131072,
+    "goals": ["chat", "coding", "vision"],
+    "tiers": ["gpu-8"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/gemma4/tags",
+      "quantization": "https://ollama.com/library/gemma4:e4b-it-q4_K_M",
+      "card": "https://huggingface.co/google/gemma-4-E4B-it"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Gemma 4 12B IT",
+    "tag": "gemma4:12b-it-q4_K_M",
+    "quantization": "Q4_K_M",
+    "downloadGB": 8,
+    "minVramGB": 9.4,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["chat", "coding", "vision"],
+    "tiers": ["gpu-12", "apple-16"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/gemma4/tags",
+      "quantization": "https://ollama.com/library/gemma4:12b-it-q4_K_M",
+      "card": "https://huggingface.co/google/gemma-4-12B-it"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Gemma 4 E4B IT",
+    "tag": "gemma4:e4b-it-q8_0",
+    "quantization": "Q8_0",
+    "downloadGB": 9,
+    "minVramGB": 10.4,
+    "minRamGB": 8,
+    "contextTokens": 131072,
+    "goals": ["chat", "coding", "vision"],
+    "tiers": ["gpu-12", "apple-16"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/gemma4/tags",
+      "quantization": "https://ollama.com/library/gemma4:e4b-it-q8_0",
+      "card": "https://huggingface.co/google/gemma-4-E4B-it"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Qwen3 VL 8B Instruct",
+    "tag": "qwen3-vl:8b-instruct-q8_0",
+    "quantization": "Q8_0",
+    "downloadGB": 9.9,
+    "minVramGB": 11.3,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["vision"],
+    "tiers": ["gpu-12", "apple-16"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/qwen3-vl/tags",
+      "quantization": "https://ollama.com/library/qwen3-vl:8b-instruct-q8_0",
+      "card": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Qwen3.5 9B",
+    "tag": "qwen3.5:9b-q8_0",
+    "quantization": "Q8_0",
+    "downloadGB": 10,
+    "minVramGB": 11.4,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["coding", "chat"],
+    "tiers": ["gpu-12", "gpu-16", "apple-16"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/qwen3.5/tags",
+      "quantization": "https://ollama.com/library/qwen3.5:9b-q8_0",
+      "card": "https://huggingface.co/Qwen/Qwen3.5-9B"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Gemma 4 12B IT",
+    "tag": "gemma4:12b-it-q8_0",
+    "quantization": "Q8_0",
+    "downloadGB": 13,
+    "minVramGB": 14.7,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["chat", "coding", "vision"],
+    "tiers": ["gpu-16"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/gemma4/tags",
+      "quantization": "https://ollama.com/library/gemma4:12b-it-q8_0",
+      "card": "https://huggingface.co/google/gemma-4-12B-it"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Qwen3.5 27B",
+    "tag": "qwen3.5:27b-q4_K_M",
+    "quantization": "Q4_K_M",
+    "downloadGB": 17,
+    "minVramGB": 19.2,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["coding", "chat"],
+    "tiers": ["gpu-24", "apple-32"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/qwen3.5/tags",
+      "quantization": "https://ollama.com/library/qwen3.5:27b-q4_K_M",
+      "card": "https://huggingface.co/Qwen/Qwen3.5-27B"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Gemma 4 26B A4B IT",
+    "tag": "gemma4:26b-a4b-it-q4_K_M",
+    "quantization": "Q4_K_M",
+    "downloadGB": 18,
+    "minVramGB": 20.3,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["chat", "coding", "vision"],
+    "tiers": ["gpu-24", "apple-32"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/gemma4/tags",
+      "quantization": "https://ollama.com/library/gemma4:26b-a4b-it-q4_K_M",
+      "card": "https://huggingface.co/google/gemma-4-26B-A4B-it"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Gemma 4 31B IT",
+    "tag": "gemma4:31b-it-q4_K_M",
+    "quantization": "Q4_K_M",
+    "downloadGB": 20,
+    "minVramGB": 22.5,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["chat", "coding", "vision"],
+    "tiers": ["gpu-24", "apple-32"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/gemma4/tags",
+      "quantization": "https://ollama.com/library/gemma4:31b-it-q4_K_M",
+      "card": "https://huggingface.co/google/gemma-4-31B-it"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Qwen3 VL 32B Instruct",
+    "tag": "qwen3-vl:32b-instruct-q4_K_M",
+    "quantization": "Q4_K_M",
+    "downloadGB": 21,
+    "minVramGB": 23.7,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["vision"],
+    "tiers": ["gpu-24", "apple-32"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/qwen3-vl/tags",
+      "quantization": "https://ollama.com/library/qwen3-vl:32b-instruct-q4_K_M",
+      "card": "https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Qwen3.5 35B A3B",
+    "tag": "qwen3.5:35b-a3b-q4_K_M",
+    "quantization": "Q4_K_M",
+    "downloadGB": 22,
+    "minVramGB": 24.8,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["coding", "chat"],
+    "tiers": ["apple-32"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/qwen3.5/tags",
+      "quantization": "https://ollama.com/library/qwen3.5:35b-a3b-q4_K_M",
+      "card": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Gemma 4 31B IT",
+    "tag": "gemma4:31b-it-q8_0",
+    "quantization": "Q8_0",
+    "downloadGB": 34,
+    "minVramGB": 38.3,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["chat", "coding", "vision"],
+    "tiers": ["apple-64"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/gemma4/tags",
+      "quantization": "https://ollama.com/library/gemma4:31b-it-q8_0",
+      "card": "https://huggingface.co/google/gemma-4-31B-it"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Qwen3 VL 32B Instruct",
+    "tag": "qwen3-vl:32b-instruct-q8_0",
+    "quantization": "Q8_0",
+    "downloadGB": 36,
+    "minVramGB": 40.5,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["vision"],
+    "tiers": ["apple-64"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/qwen3-vl/tags",
+      "quantization": "https://ollama.com/library/qwen3-vl:32b-instruct-q8_0",
+      "card": "https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct"
+    },
+    "lastVerified": "2026-12-19"
+  },
+  {
+    "model": "Qwen3.5 35B A3B",
+    "tag": "qwen3.5:35b-a3b-q8_0",
+    "quantization": "Q8_0",
+    "downloadGB": 39,
+    "minVramGB": 43.9,
+    "minRamGB": 8,
+    "contextTokens": 262144,
+    "goals": ["coding", "chat"],
+    "tiers": ["apple-64"],
+    "speed": "not measured",
+    "sources": {
+      "size": "https://ollama.com/library/qwen3.5/tags",
+      "quantization": "https://ollama.com/library/qwen3.5:35b-a3b-q8_0",
+      "card": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B"
+    },
+    "lastVerified": "2026-12-19"
+  }
+]
