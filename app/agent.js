@@ -58,7 +58,7 @@ async function freeCommand(userData, env, catalog, emit) {
   const { StdioClientTransport } = require('@modelcontextprotocol/sdk/client/stdio.js')
   const client = new Client({ name: 'retro-code', version: require('../package.json').version })
   const transport = new StdioClientTransport({ command: process.execPath, stderr: 'ignore',
-    args: [require.resolve('../finder/server'), userData], env: { ...env, ELECTRON_RUN_AS_NODE: '1' } })
+    args: [require('../engine/paths').finder, userData], env: { ...env, ELECTRON_RUN_AS_NODE: '1' } })
   try {
     await client.connect(transport)
     for (const [name, args, accept] of [['find_free_models', { task: 'coding' }, catalog.models], ['search_new_offers', {}, catalog.offers]]) {

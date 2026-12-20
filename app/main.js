@@ -136,7 +136,7 @@ function useFolder(dir) {
   }
 }
 function createSample() {
-  if (!fs.existsSync(sample)) fs.cpSync(path.resolve(__dirname, '../demo/retro-code-demo'), sample, { recursive: true })
+  if (!fs.existsSync(sample)) fs.cpSync(require('../engine/paths').sample, sample, { recursive: true })
 }
 async function external(link) {
   const url = new URL(link)

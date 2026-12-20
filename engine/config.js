@@ -3,7 +3,7 @@ const fs = require('node:fs/promises');
 const quote = JSON.stringify;
 
 function config(provider, base, userData, policy, address) {
-  const finder = path.resolve(__dirname, '../finder/server.js');
+  const finder = require('./paths').finder;
   const plan = provider.mode === 'codex-plan';
   return [
     ...(provider.model ? ['model = ' + quote(provider.model)] : []),

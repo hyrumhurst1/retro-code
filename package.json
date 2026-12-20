@@ -8,8 +8,9 @@
   "main": "app/main.js",
   "scripts": {
     "start": "electron .",
-    "test": "node --test",
-    "smoke": "node scripts/smoke.js"
+    "test": "node --test \"app/*.test.js\" \"bridge/*.test.js\" \"engine/*.test.js\" \"finder/*.test.js\" \"tools/*.test.js\"",
+    "smoke": "node scripts/smoke.js",
+    "dist": "electron-builder --win --x64 --publish never"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.3",
@@ -20,6 +21,57 @@
   },
   "devDependencies": {
     "electron": "45.8.2",
+    "electron-builder": "26.18.0",
     "playwright-core": "1.66.1"
+  },
+  "build": {
+    "appId": "com.hyrumhurst.retrocode",
+    "npmRebuild": false,
+    "publish": null,
+    "files": [
+      "app/**/*",
+      "engine/*.js",
+      "bridge/**/*",
+      "finder/**/*",
+      "tools/**/*",
+      "demo/**/*",
+      "third_party/**/*",
+      "NOTICE",
+      "LICENSE",
+      "!**/*.test.js"
+    ],
+    "asarUnpack": [
+      "node_modules/**/*",
+      "package.json",
+      "engine/**/*",
+      "bridge/**/*",
+      "finder/**/*",
+      "tools/**/*",
+      "app/icons/**/*",
+      "app/recommender/**/*",
+      "demo/**/*"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "app/icons/retro-code.ico",
+      "signAndEditExecutable": true,
+      "signExecutable": false
+    },
+    "nsis": {
+      "artifactName": "RETRO-CODE-Setup-${version}.exe",
+      "oneClick": true,
+      "perMachine": false,
+      "allowElevation": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "runAfterFinish": false
+    },
+    "portable": {
+      "artifactName": "RETRO-CODE-${version}-portable.exe",
+      "requestExecutionLevel": "user"
+    }
   }
 }

@@ -1,9 +1,8 @@
 const { createInterface } = require('node:readline');
 const { spawn } = require('node:child_process');
-const path = require('node:path');
+const { cli } = require('./paths');
 
 function server(cwd, env) {
-  const cli = path.join(path.dirname(require.resolve('@openai/codex/package.json')), 'bin/codex.js');
   return spawn(process.execPath, [cli, 'app-server', '--stdio', '--strict-config'], {
     cwd, env: { ...env, ELECTRON_RUN_AS_NODE: '1' }, windowsHide: true, stdio: ['pipe', 'pipe', 'ignore']
   });
